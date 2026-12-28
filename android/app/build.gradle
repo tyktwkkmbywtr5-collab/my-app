@@ -1,4 +1,4 @@
-﻿plugins {
+plugins {
     id 'com.android.application'
 }
 
@@ -17,12 +17,7 @@ android {
     buildTypes {
         release {
             minifyEnabled false
-        }
-    }
-
-    sourceSets {
-        main {
-            assets.srcDirs = ['src/main/assets', '../../www']
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
 }
